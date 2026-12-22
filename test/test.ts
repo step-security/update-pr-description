@@ -33,9 +33,7 @@ describe('PR Body Updater Tests', () => {
 
     jest.resetModules();
     jest.doMock('@actions/github', () => {
-      const original: any = jest.requireActual('@actions/github');
       return {
-        ...original,
         context: {
           repo: {
             owner: 'owner',
@@ -530,9 +528,7 @@ describe('PR Body Updater Tests', () => {
     });
 
     jest.doMock('@actions/github', () => {
-      const original: any = jest.requireActual('@actions/github');
       return {
-        ...original,
         context: {
           repo: {
             owner: 'owner',
@@ -603,9 +599,7 @@ describe('PR Body Updater Tests', () => {
     const mockEmptyListPRs = jest.fn().mockResolvedValue({ data: [] } as never);
 
     jest.doMock('@actions/github', () => {
-      const original: any = jest.requireActual('@actions/github');
       return {
-        ...original,
         context: {
           repo: {
             owner: 'owner',
