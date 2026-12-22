@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "nefrob/pr-description",
-    "synced_tag": "v1.0.0",
-    "synced_commit": "9dd987e59ec0d525ba3291fd7d4509c76157416d",
+    "synced_tag": "v1.3.0",
+    "synced_commit": "30859d560129561327a48ec569ec3b6aa62dd2c9",
     "archived": false
   },
   "build": {
